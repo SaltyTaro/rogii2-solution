@@ -13,7 +13,7 @@ No external data was used. The only outside inputs are ImageNet-pretrained encod
 | **From scratch** | everything, starting with ImageNet encoders | about 160 GPU hours and 6 days of CPU |
 | **From our network weights** | no network is trained; inference and all fitted selection stages run | about 30 GPU hours and 5 days of CPU |
 
-The commands are the same. For the second way, unpack the supplied `weights-*.tar` archives (186 files, 4.0 GB) in
+The commands are the same. For the second way, unpack the three `weights-*.tar` archives of [release v1.0](https://github.com/SaltyTaro/rogii2-solution/releases/tag/v1.0) (186 files, 4.0 GB) in
 `/data/rogii/supplied` (paths and hashes in `WEIGHTS.csv`), run `export SUPPLIED=/data/rogii/supplied` first, and use `replay` in stage 9 as shown below.
 
 ## Hardware
@@ -128,3 +128,7 @@ Pretrained encoders (Hugging Face, downloaded by `timm` / `segmentation_models_p
 * `kernels/`: networks trained on a GPU. `kernels/unet/history/` holds the versions the five oldest runs used
 * `prep/`: training inputs. `pipeline/`: maps to curves, candidate pools, selectors
 * `experiments/`: the later stages. `eval/<name>` is always batch 12, `subs/<name>` always test
+
+## License
+
+MIT, see [LICENSE](LICENSE). The competition data is not included: get it from the competition page, under its rules.
